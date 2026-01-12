@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Крестики-нолики</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Крестики-нолики</h1>
+    
+    <label class="theme-switch">
+      <input type="checkbox" data-js-theme-toggle />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <p class="status" data-js-status>
+    Ход: <span class="status__player">X</span>
+  </p>
+
+  <div class="board" data-js-board>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+    <div class="cell" data-js-cell></div>
+  </div> 
+
+  <div class="score">
+    <span class="score__item">
+      X: <strong data-js-score-x>0</strong>
+    </span>
+    <span class="score__item">
+      O: <strong data-js-score-o>0</strong>
+    </span>
+  </div>
+
+  <button 
+    class="button__restart"
+    data-js-restart-button
+  >
+    Заново
+  </button>
+</body>
+</html>
